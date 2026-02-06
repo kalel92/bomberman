@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Bomber | Retro-Future Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>CYBER <span class="highlight">BOMBER</span></h1>
+            <div class="controls-hint">
+                <span>[Arrows] Move</span>
+                <span>[Space] Place Bomb</span>
+            </div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+
+            <div id="game-over-screen" class="overlay-screen hidden">
+                <h2>SYSTEM CRASHED</h2>
+                <p>All lives lost in the grid.</p>
+                <button id="restart-btn" class="cyber-btn">REBOOT SYSTEM</button>
+            </div>
+
+            <div id="ui-overlay" class="glass-panel">
+                <div class="stat">
+                    <span class="label">LEVEL</span>
+                    <span id="level-count" class="value">1</span>
+                </div>
+                <div class="stat">
+                    <span class="label">LIVES</span>
+                    <span id="lives-count" class="value">3</span>
+                </div>
+                <div class="stat">
+                    <span class="label">RANGE</span>
+                    <span id="range-count" class="value">1</span>
+                </div>
+                <div class="stat">
+                    <span class="label">KEY</span>
+                    <span id="key-status" class="value">NO</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Inspired by Bomberman • Built with Passion</p>
+        </footer>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
